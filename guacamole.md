@@ -8,3 +8,6 @@
 * Cilantro
 
 ## Instructions
+* Cut avocados and remove pit
+* Slice avocados
+* Mash and add ingredients≈
